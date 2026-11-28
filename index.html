@@ -70,8 +70,11 @@
             <h2 id="contact-heading">Let's talk.</h2>
             <p>An idea, a collaboration, or just a good conversation.</p>
           </div>
-          <!-- TODO: Configure the private-address form endpoint and real CAPTCHA flow before enabling submission. -->
-          <form class="contact-form" id="contact-form" method="post" data-ready="false">
+          <form class="contact-form" id="contact-form" action="https://formsubmit.co/1e705a50b6e15f6b76f58eb0eb58dfa8" method="post">
+            <input type="hidden" name="_next" value="https://marciovm.com/thanks.html">
+            <input type="hidden" name="_subject" value="New message from marciovm.com">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
             <div class="form-row">
               <div class="field">
                 <label for="contact-name">Name</label>
@@ -90,9 +93,8 @@
               <label for="contact-honey">Leave this field blank</label>
               <input id="contact-honey" name="_honey" type="text" tabindex="-1" autocomplete="off">
             </div>
-            <div id="contact-verification"></div>
-            <p class="form-status" id="contact-status" role="status" aria-live="polite" hidden></p>
-            <button class="button" type="submit" disabled>Send message</button>
+            <p class="form-note">A quick spam check follows.</p>
+            <button class="button" type="submit">Send message</button>
           </form>
         </section>
       </main>
