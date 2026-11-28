@@ -387,7 +387,7 @@ textarea:hover {
   }
 }
 
-@media (max-width: 47.5rem) {
+@media (max-width: 56.25rem) {
   body {
     font-size: 1.0625rem;
   }
@@ -506,3 +506,4 @@ textarea:hover {
     transition: none !important;
   }
 }
+
