@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marciovm.com/sitemap.xml

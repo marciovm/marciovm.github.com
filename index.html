@@ -1,56 +1,106 @@
 <!doctype html>
-<html>
-<head>
-    <!-- Required meta tags -->
+<html lang="en">
+  <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!--  CSS -->
-    <link href="css/marciovm.css" rel="stylesheet">
-    <link href='https://fonts.googleapis.com/css?family=Muli' rel='stylesheet' type='text/css'>
-   <!-- Add icon library -->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>Marcio von Muhlen — Product leader &amp; founder</title>
+    <meta name="description" content="I'm Marcio, a product leader and founder curious about people, technology, and the businesses that emerge when the two meet.">
+    <link rel="canonical" href="https://marciovm.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Marcio von Muhlen — Always curious. Always building.">
+    <meta property="og:description" content="Product leader and founder. Thoughts on people, technology, and building things that matter.">
+    <meta property="og:url" content="https://marciovm.com/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@marciovm">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/site.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <header class="site-header">
+        <a class="wordmark" href="/">Marcio von Muhlen</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#essays">Essays</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
-    <link rel="icon" type="image/png" sizes="96x96" href="https://marciovm.com/public/favicon.ico">
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-15152296-1"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+      <main id="main">
+        <section class="intro split" id="about" aria-labelledby="intro-heading">
+          <div class="intro-heading">
+            <h1 id="intro-heading"><span>Always curious.</span><span>Always building.</span></h1>
+            <nav class="social-links" aria-label="Social profiles">
+              <a href="https://x.com/marciovm">Twitter / X</a>
+              <a href="https://www.linkedin.com/in/marciovm">LinkedIn</a>
+              <a href="https://github.com/marciovm">GitHub</a>
+            </nav>
+          </div>
+          <p class="bio">I'm Marcio, a product leader and founder curious about people, technology, and the businesses that emerge when the two meet. I've built products at Doximity, Dropbox, Stripe, and now Nubank, and founded two startups along the way. I'm happiest solving important problems with small teams of exceptional builders. I live with my family near Boston, MA.</p>
+        </section>
 
-    gtag('config', 'UA-15152296-1', { 'optimize_id': 'GTM-MGLT78P'});
-    </script>
-    <title>Marcio's homepage</title>
-</head>
+        <section class="essays section" id="essays" aria-labelledby="essays-heading">
+          <div class="section-heading">
+            <h2 id="essays-heading">Essays</h2>
+            <p>A few things I've written.</p>
+          </div>
+          <ol class="essay-list">
+            <li class="essay">
+              <time datetime="2017">2017</time>
+              <a class="essay-title" href="https://medium.com/@marciovm/what-to-know-before-building-your-first-voice-skill-597c99141805">What to know before building your first voice skill</a>
+              <span class="essay-source">Medium</span>
+            </li>
+            <li class="essay">
+              <time datetime="2016">2016</time>
+              <a class="essay-title" href="https://blog.dropbox.com/topics/company/announcing-adminx">Introducing AdminX: New ways to securely manage collaboration at scale</a>
+              <span class="essay-source">Dropbox</span>
+            </li>
+            <li class="essay">
+              <time datetime="2011">2011</time>
+              <a class="essay-title" href="/i-want-a-github-of-science.html">We Need a Github of Science</a>
+              <span class="essay-source">Essay</span>
+            </li>
+          </ol>
+        </section>
 
-<body>
-  <div class="container-fluid">
-    <div class="row-fluid white-background">
-      <div class="span12">
-        <a href="https://marciovm.com/index.html" class="fa fa-map-signs"></a>
-        <a target="_blank" href="https://www.twitter.com/marciovm" class="fa fa-twitter"></a>
-        <a target="_blank" href="https://www.instagram.com/marciovm/" class="fa fa-instagram"></a>
-        <a target="_blank" href="https://github.com/marciovm" class="fa fa-github"></a>
-        <a target="_blank" href="https://www.linkedin.com/in/marciovm" class="fa fa-linkedin"></a>
-      </div>
+        <section class="contact section split" id="contact" aria-labelledby="contact-heading">
+          <div class="section-heading contact-intro">
+            <h2 id="contact-heading">Let's talk.</h2>
+            <p>An idea, a collaboration, or just a good conversation.</p>
+          </div>
+          <!-- TODO: Configure the private-address form endpoint and real CAPTCHA flow before enabling submission. -->
+          <form class="contact-form" id="contact-form" method="post" data-ready="false">
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+              </div>
+              <div class="field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" maxlength="5000" required></textarea>
+            </div>
+            <div class="honeypot" hidden aria-hidden="true">
+              <label for="contact-honey">Leave this field blank</label>
+              <input id="contact-honey" name="_honey" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div id="contact-verification"></div>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite" hidden></p>
+            <button class="button" type="submit" disabled>Send message</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="footer-name" href="/">Marcio von Muhlen</a>
+        <a class="footer-domain" href="https://marciovm.com/">marciovm.com</a>
+      </footer>
     </div>
-  </div>
-  <div class="container-fluid-post">
-		<div class="post">
-      <br>
-      <img class="mug-shot" src="https://marciovm.com/marcio_mug_circle.png">
-      <h2>About</h2>
-      <p>👋🏼 Hi, I'm Marcio von Muhlen. Welcome to my old-school homepage. I'm building <a href="https://home3.co">Home3</a>.</p>
-      <br>
-      <h2>Links</h2>
-      <p><a target="_blank" class="post-link" href="https://www.youtube.com/channel/UCeSgho1y8OYVg_XYP3LInLQ">Dr. von Muhlen</a>, a health and wellness YouTube channel for the Brazil market with 250k followers, co-built with my dad</p>
-      <p><a target="_blank" class="post-link" href="https://blog.usejournal.com/what-to-know-before-building-your-first-voice-skill-597c99141805">What to know before building your first voice skill</a>, based on a side-project I launched with a friend</p>
-      <p><a target="_blank" class="post-link" href="https://www.youtube.com/watch?v=NMQYKAX7lFE">CASE São Paulo startup conference</a>, a media interview after keynoting to 2,000 aspiring Brazilian entrepreneurs</p>
-      <p><a target="_blank" class="post-link" href="https://blog.dropbox.com/topics/company/announcing-adminx">Introducing AdminX</a>, a Dropbox launch announcement</p>
-      <p><a class="post-link" href="https://marciovm.com/i-want-a-github-of-science.html">We need a Github of Science</a>, an essay from 2011 on how science communications can learn from Open Source</p>
-      <br>
-      <p class="photo-credit"><a target="_blank" href="https://unsplash.com/photos/kn5i4gUyhYM">Background photo credit</a></p>
-    </div>
-	</div>
-</BODY>
-</HTML>
+  </body>
+</html>
