@@ -176,6 +176,10 @@ h2 {
   max-width: 38rem;
 }
 
+.bio p + p {
+  margin-top: 1rem;
+}
+
 .social-links {
   flex-wrap: wrap;
   gap: 1.75rem;
